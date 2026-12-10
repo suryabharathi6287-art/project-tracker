@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36154463/README.md)
 # Project Tracker
 
 A simple full-stack web app that helps a software company track projects, tasks and deadlines in one place, so project managers can see **what is pending, who owns it, what is late, and how each project is progressing**.
